@@ -83,6 +83,6 @@
 ## 📫 Connect With Me
 
 - LinkedIn: [linkedin.com/in/vijaykumar203](https://www.linkedin.com/in/vijaykumar203/)
-- Email: vijaykumar203@example.com
+- Email: [Click Here](vijaykumar218203@gmail.com)
 
 ---
